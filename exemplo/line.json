@@ -1,0 +1,7 @@
+{
+ "speed_kmh": 28,
+ "lip_m": 1.8,
+ "gap_m": 4.5,
+ "slope_deg": 30,
+ "jumps": 4
+}
